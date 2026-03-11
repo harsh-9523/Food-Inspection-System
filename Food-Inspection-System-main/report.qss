@@ -1,0 +1,357 @@
+/* ========================================
+   REPORT PAGE STYLESHEET
+   Food Inspection AI System
+   Qt 5.12 Compatible
+   ======================================== */
+
+/* ==================== MAIN REPORT WIDGET ==================== */
+QWidget#Report {
+    background: qlineargradient(x1:0, y1:0, x2:1, y2:1,
+                                stop:0 #f8f9fa, 
+                                stop:1 #e9ecef);
+}
+
+/* ==================== GLOBAL FRAME STYLING ==================== */
+QFrame {
+    border-radius: 12px;
+}
+
+/* ==================== GLOBAL BUTTON STYLING ==================== */
+QPushButton {
+    border-radius: 32px;
+    background-color: rgba(255, 255, 255, 0.9);
+    border: 2px solid rgba(255, 163, 72, 0.3);
+}
+
+QPushButton:hover {
+    background-color: rgba(255, 255, 255, 1);
+    border: 2px solid rgba(255, 163, 72, 0.6);
+}
+
+QPushButton:pressed {
+    background-color: rgba(255, 163, 72, 0.2);
+}
+
+/* ==================== GLOBAL LABEL STYLING ==================== */
+QLabel {
+    color: #2c3e50;
+    font-weight: 500;
+}
+
+/* ==================== GLOBAL TEXTEDIT STYLING ==================== */
+QTextEdit {
+    background-color: rgba(255, 255, 255, 0.95);
+    border: 2px solid #e0e0e0;
+    border-radius: 10px;
+    padding: 10px;
+    color: #2c3e50;
+}
+
+/* ==================== HEADER FRAME ==================== */
+QFrame#frameHeader_2 {
+    background: qlineargradient(x1:0, y1:0, x2:1, y2:0,
+                                stop:0 #ff6b35, 
+                                stop:0.5 #ffa348, 
+                                stop:1 #ffb85f);
+    border-radius: 16px;
+    border: none;
+}
+
+/* Header Buttons */
+QFrame#frameHeader_2 QPushButton {
+    background-color: rgba(255, 255, 255, 0.25);
+    border: 2px solid rgba(255, 255, 255, 0.4);
+    border-radius: 32px;
+}
+
+QFrame#frameHeader_2 QPushButton:hover {
+    background-color: rgba(255, 255, 255, 0.4);
+    border: 2px solid rgba(255, 255, 255, 0.7);
+}
+
+QFrame#frameHeader_2 QPushButton:pressed {
+    background-color: rgba(255, 255, 255, 0.2);
+}
+
+/* Close Button Icon */
+QPushButton#btnClose {
+    border-image: url(:/images/close.png) 0 0 0 0 stretch stretch;
+}
+
+/* Back Button Icon */
+QPushButton#btnBack {
+    border-image: url(:/images/back.png) 0 0 0 0 stretch stretch;
+}
+
+/* go to Home Dashboard Icon */
+QPushButton#backButton {
+    border-image: url(:/images/home.png) 0 0 0 0 stretch stretch;
+}
+
+/* Header Logo */
+QLabel#label_6 {
+    border-image: url(:/images/logo.png) 0 0 0 0 stretch stretch;
+    background-color: transparent;
+    border: none;
+}
+
+/* ==================== COLOR STATS STRIP (frame_2) ==================== */
+QFrame#frame_2 {
+    background-color: rgba(255, 255, 255, 0.95);
+    border-radius: 14px;
+    border: 1px solid rgba(0, 0, 0, 0.08);
+}
+
+QFrame#frame_2 QLabel {
+    font-size: 14pt;
+    font-weight: 600;
+    padding: 8px 15px;
+    background-color: rgba(52, 152, 219, 0.1);
+    border-radius: 8px;
+    margin: 5px;
+    color: #2c3e50;
+}
+
+/* ==================== COLOR LABELS (frame_3) ==================== */
+QFrame#frame_3 {
+    background-color: transparent;
+    border: none;
+}
+
+/* Individual Color Labels */
+QLabel#lblBlue {
+    background-color: qlineargradient(x1:0, y1:0, x2:1, y2:0,
+                                      stop:0 rgba(52, 152, 219, 0.2), 
+                                      stop:1 rgba(52, 152, 219, 0.15));
+    border-left: 4px solid #3498db;
+}
+
+QLabel#lblRed {
+    background-color: qlineargradient(x1:0, y1:0, x2:1, y2:0,
+                                      stop:0 rgba(231, 76, 60, 0.2), 
+                                      stop:1 rgba(231, 76, 60, 0.15));
+    border-left: 4px solid #e74c3c;
+}
+
+QLabel#lblYellow {
+    background-color: qlineargradient(x1:0, y1:0, x2:1, y2:0,
+                                      stop:0 rgba(241, 196, 15, 0.2), 
+                                      stop:1 rgba(241, 196, 15, 0.15));
+    border-left: 4px solid #f1c40f;
+}
+
+QLabel#lblBlack {
+    background-color: qlineargradient(x1:0, y1:0, x2:1, y2:0,
+                                      stop:0 rgba(52, 73, 94, 0.2), 
+                                      stop:1 rgba(52, 73, 94, 0.15));
+    border-left: 4px solid #34495e;
+}
+
+QLabel#lblGreen {
+    background-color: qlineargradient(x1:0, y1:0, x2:1, y2:0,
+                                      stop:0 rgba(46, 204, 113, 0.2), 
+                                      stop:1 rgba(46, 204, 113, 0.15));
+    border-left: 4px solid #2ecc71;
+}
+
+QLabel#lblWhite {
+    background-color: qlineargradient(x1:0, y1:0, x2:1, y2:0,
+                                      stop:0 rgba(189, 195, 199, 0.3), 
+                                      stop:1 rgba(189, 195, 199, 0.2));
+    border-left: 4px solid #bdc3c7;
+}
+
+QLabel#lblOther {
+    background-color: qlineargradient(x1:0, y1:0, x2:1, y2:0,
+                                      stop:0 rgba(155, 89, 182, 0.2), 
+                                      stop:1 rgba(155, 89, 182, 0.15));
+    border-left: 4px solid #9b59b6;
+}
+
+QLabel#lblOrange {
+    background-color: qlineargradient(x1:0, y1:0, x2:1, y2:0,
+                                      stop:0 rgba(230, 126, 34, 0.2), 
+                                      stop:1 rgba(230, 126, 34, 0.15));
+    border-left: 4px solid #e67e22;
+}
+
+/* ==================== TOTAL COUNT CARD (frame_4) ==================== */
+QFrame#frame_4 {
+    background: qlineargradient(x1:0, y1:0, x2:1, y2:1,
+                                stop:0 #667eea, 
+                                stop:1 #764ba2);
+    border-radius: 12px;
+    border: none;
+}
+
+QFrame#frame_4 QLabel {
+    background-color: transparent;
+    color: white;
+    font-size: 16pt;
+    font-weight: 700;
+    border: none;
+    padding: 10px;
+}
+
+QLabel#lbltotal {
+    background-color: transparent;
+    color: white;
+}
+
+/* ==================== BOTTOM AREA ==================== */
+QFrame#frameBottom {
+    background-color: transparent;
+    border: none;
+}
+
+/* ==================== DATA VISUALIZATION PANEL (widgetMiddle) ==================== */
+QWidget#widgetMiddle {
+    background-color: rgba(255, 255, 255, 0.95);
+    border-radius: 14px;
+    border: 1px solid rgba(0, 0, 0, 0.08);
+}
+
+QLabel#label {
+    font-size: 18pt;
+    font-weight: 700;
+    color: #2c3e50;
+    padding: 15px;
+    background-color: transparent;
+    border: none;
+}
+
+QWidget#frameChart_2 {
+    background-color: transparent;
+}
+
+/* ==================== RIGHT DETAILS PANEL (frame) ==================== */
+QFrame#frame {
+    background-color: rgba(255, 255, 255, 0.95);
+    border-radius: 14px;
+    border: 1px solid rgba(0, 0, 0, 0.08);
+}
+
+QFrame#frame QLabel {
+    font-size: 15pt;
+    font-weight: 600;
+    padding: 8px;
+    color: #2c3e50;
+}
+
+/* ==================== GOOD/BAD SUMMARY WIDGET ==================== */
+QWidget#widget {
+    background: qlineargradient(x1:0, y1:0, x2:1, y2:0,
+                                stop:0 rgba(255, 235, 238, 1), 
+                                stop:1 rgba(232, 245, 233, 1));
+    border-radius: 12px;
+    border: 2px solid rgba(0, 0, 0, 0.05);
+}
+
+QWidget#widget QLabel {
+    background-color: transparent;
+    border: none;
+    padding: 10px 20px;
+}
+
+/* Bad Label */
+QLabel#bed_2 {
+    font-size: 20px;
+    color: rgb(224, 27, 36);
+    font-weight: 700;
+    background-color: transparent;
+}
+
+/* Good Label */
+QLabel#good_2 {
+    font-size: 20px;
+    color: rgb(38, 162, 105);
+    font-weight: 700;
+    background-color: transparent;
+}
+
+/* ==================== SESSION TIMING TEXTEDIT ==================== */
+QTextEdit#textEdit {
+    background: qlineargradient(x1:0, y1:0, x2:1, y2:0,
+                                stop:0 #667eea, 
+                                stop:1 #764ba2);
+    color: white;
+    font-size: 16pt;
+    font-weight: 700;
+    border: none;
+    border-radius: 10px;
+    padding: 10px;
+}
+
+/* ==================== SESSION DETAILS WIDGET ==================== */
+QWidget#sessionDetails {
+    background-color: rgba(245, 247, 250, 0.8);
+    border-radius: 10px;
+    padding: 10px;
+}
+
+QWidget#sessionDetails QLabel {
+    background-color: transparent;
+    border: none;
+    padding: 8px;
+    font-size: 14pt;
+}
+
+/* Session Time Labels */
+QLabel#startTime,
+QLabel#endTime,
+QLabel#totalTime,
+QLabel#actualTime {
+    background-color: transparent;
+    border: none;
+}
+
+/* ==================== TEMPERATURE LABEL ==================== */
+QLabel#lblTemperature {
+    background: qlineargradient(x1:0, y1:0, x2:1, y2:0,
+                                stop:0 rgba(255, 107, 107, 0.15), 
+                                stop:1 rgba(78, 205, 196, 0.15));
+    border-radius: 8px;
+    padding: 12px;
+}
+
+/* ==================== EXPORT BUTTON ==================== */
+QPushButton#btnExport {
+    background: qlineargradient(x1:0, y1:0, x2:1, y2:1,
+                                stop:0 #f093fb, 
+                                stop:1 #f5576c);
+    border: none;
+    border-radius: 12px;
+    border-image: url(:/images/pdf.png) 0 0 0 0 stretch stretch;
+}
+
+QPushButton#btnExport:hover {
+    background: qlineargradient(x1:0, y1:0, x2:1, y2:1,
+                                stop:0 #f5576c, 
+                                stop:1 #f093fb);
+}
+
+/* ==================== FOOTER ==================== */
+QFrame#Footer {
+    background-color: rgba(255, 255, 255, 0.9);
+    border-radius: 14px;
+    border: 1px solid rgba(0, 0, 0, 0.08);
+}
+
+QLabel#footerLeft,
+QLabel#footerRight {
+    color: #7f8c8d;
+    font-size: 13px;
+    font-weight: 500;
+    padding: 10px;
+}
+
+QLabel#lblDateTime{
+   background: qlineargradient(x1:0, y1:0, x2:1, y2:0,
+                                stop:0 #ff512f, 
+                                stop:0.3 #f09819, 
+                                stop:0.6 #ff8a00, 
+                                stop:1 #ffb347);
+    color: rgb(10, 17, 18);
+    font-size: 20px;
+    font:bold;
+}

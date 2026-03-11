@@ -1,0 +1,268 @@
+/* ========================================================
+   HARDWARE MONITOR PAGE STYLESHEET
+   Food Inspection AI System  –  Qt 5.12 Compatible
+   ======================================================== */
+
+/* ── Main widget ── */
+QWidget#Hardware {
+    background: qlineargradient(x1:0, y1:0, x2:1, y2:1,
+                                stop:0 #f8f9fa,
+                                stop:1 #e9ecef);
+}
+
+/* ── Scroll area ── */
+QScrollArea {
+    background: transparent;
+    border: none;
+}
+QWidget#scrollContents {
+    background: transparent;
+}
+QScrollBar:vertical {
+    background: rgba(0,0,0,0.08);
+    width: 8px;
+    border-radius: 4px;
+}
+QScrollBar::handle:vertical {
+    background: rgba(102,126,234,0.6);
+    border-radius: 4px;
+    min-height: 30px;
+}
+QScrollBar::add-line:vertical,
+QScrollBar::sub-line:vertical { height: 0px; }
+
+/* ── Global label ── */
+QLabel {
+    color: #2c3e50;
+    font-weight: 500;
+}
+
+/* ── Global frame ── */
+QFrame {
+    border-radius: 14px;
+}
+
+/* ── Global button ── */
+QPushButton {
+    border-radius: 32px;
+    background-color: rgba(255,255,255,0.9);
+    border: 2px solid rgba(255,163,72,0.3);
+}
+QPushButton:hover  { background-color: white; border-color: rgba(255,163,72,0.7); }
+QPushButton:pressed{ background-color: rgba(255,163,72,0.2); }
+
+/* ════════════════════ HEADER ════════════════════ */
+QFrame#frameHeader {
+    background: qlineargradient(x1:0, y1:0, x2:1, y2:0,
+                                stop:0 #ff6b35,
+                                stop:0.5 #ffa348,
+                                stop:1 #ffb85f);
+    border-radius: 16px;
+    border: none;
+}
+QFrame#frameHeader QPushButton {
+    background-color: rgba(255,255,255,0.25);
+    border: 2px solid rgba(255,255,255,0.45);
+    border-radius: 32px;
+}
+QFrame#frameHeader QPushButton:hover  { background-color: rgba(255,255,255,0.45); border-color: rgba(255,255,255,0.8); }
+QFrame#frameHeader QPushButton:pressed{ background-color: rgba(255,255,255,0.18); }
+QFrame#frameHeader QLabel             { background-color: transparent; border: none; color: white; }
+
+QPushButton#btnClose  { border-image: url(:/images/close.png)  0 0 0 0 stretch stretch; }
+QPushButton#btnBack   { border-image: url(:/images/back.png)   0 0 0 0 stretch stretch; }
+QPushButton#backButton{ border-image: url(:/images/home.png)   0 0 0 0 stretch stretch; }
+QLabel#lblLogo        { border-image: url(:/images/logo.png)   0 0 0 0 stretch stretch; background: transparent; border: none; }
+
+/* ════════════════════ PAGE TITLE ════════════════════ */
+QLabel#lblPageTitle {
+    font-size: 22pt;
+    font-weight: 700;
+    color: #2c3e50;
+    padding: 4px;
+    background: transparent;
+    border: none;
+}
+
+/* ════════════════════ SHARED CARD BASE ════════════════════ */
+QFrame[objectName^="card"] {
+    background-color: rgba(255,255,255,0.97);
+    border-radius: 16px;
+    border: 1px solid rgba(0,0,0,0.07);
+}
+
+/* Card title labels */
+QFrame[objectName^="card"] QLabel[objectName$="Title"] {
+    font-size: 13pt;
+    font-weight: 700;
+    color: #7f8c8d;
+    padding: 0px;
+    background: transparent;
+    border: none;
+}
+
+/* Card value labels */
+QFrame[objectName^="card"] QLabel[objectName$="Value"] {
+    font-size: 24pt;
+    font-weight: 700;
+    color: #2c3e50;
+    padding: 4px;
+    background: transparent;
+    border: none;
+}
+
+/* ════════════════════ CPU TEMP CARD ════════════════════ */
+QFrame#cardCpuTemp {
+    border-left: 5px solid #e74c3c;
+    background: qlineargradient(x1:0, y1:0, x2:1, y2:1,
+                                stop:0 rgba(255,255,255,0.98),
+                                stop:1 rgba(255,235,235,0.7));
+}
+
+/* ════════════════════ CPU USAGE CARD ════════════════════ */
+QFrame#cardCpuUsage {
+    border-left: 5px solid #3498db;
+    background: qlineargradient(x1:0, y1:0, x2:1, y2:1,
+                                stop:0 rgba(255,255,255,0.98),
+                                stop:1 rgba(235,245,255,0.7));
+}
+
+/* ════════════════════ CPU FREQ CARD ════════════════════ */
+QFrame#cardCpuFreq {
+    border-left: 5px solid #f39c12;
+    background: qlineargradient(x1:0, y1:0, x2:1, y2:1,
+                                stop:0 rgba(255,255,255,0.98),
+                                stop:1 rgba(255,248,235,0.7));
+}
+
+/* ════════════════════ GPU TEMP CARD ════════════════════ */
+QFrame#cardGpuTemp {
+    border-left: 5px solid #9b59b6;
+    background: qlineargradient(x1:0, y1:0, x2:1, y2:1,
+                                stop:0 rgba(255,255,255,0.98),
+                                stop:1 rgba(248,235,255,0.7));
+}
+
+/* ════════════════════ RAM CARD ════════════════════ */
+QFrame#cardRam {
+    border-left: 5px solid #2ecc71;
+    background: qlineargradient(x1:0, y1:0, x2:1, y2:1,
+                                stop:0 rgba(255,255,255,0.98),
+                                stop:1 rgba(235,255,245,0.7));
+}
+
+/* ════════════════════ STORAGE CARD ════════════════════ */
+QFrame#cardStorage {
+    border-left: 5px solid #1abc9c;
+    background: qlineargradient(x1:0, y1:0, x2:1, y2:1,
+                                stop:0 rgba(255,255,255,0.98),
+                                stop:1 rgba(235,255,252,0.7));
+}
+
+/* ════════════════════ UPTIME CARD ════════════════════ */
+QFrame#cardUptime {
+    border-left: 5px solid #667eea;
+    background: qlineargradient(x1:0, y1:0, x2:1, y2:1,
+                                stop:0 rgba(255,255,255,0.98),
+                                stop:1 rgba(240,242,255,0.7));
+}
+
+/* ════════════════════ INTERNET CARD ════════════════════ */
+QFrame#cardInternet {
+    border-left: 5px solid #00b894;
+    background: qlineargradient(x1:0, y1:0, x2:1, y2:1,
+                                stop:0 rgba(255,255,255,0.98),
+                                stop:1 rgba(235,255,250,0.7));
+}
+
+/* ════════════════════ NETWORK CARD ════════════════════ */
+QFrame#cardNetwork {
+    border-left: 5px solid #0984e3;
+    background: qlineargradient(x1:0, y1:0, x2:1, y2:1,
+                                stop:0 rgba(255,255,255,0.98),
+                                stop:1 rgba(235,245,255,0.7));
+}
+QLabel#lblNetworkValue {
+    font-size: 14pt;
+    line-height: 1.6;
+}
+
+/* ════════════════════ SYSTEM INFO CARD ════════════════════ */
+QFrame#cardSysInfo {
+    background: qlineargradient(x1:0, y1:0, x2:1, y2:0,
+                                stop:0 #667eea,
+                                stop:1 #764ba2);
+    border-radius: 16px;
+    border: none;
+}
+QFrame#cardSysInfo QLabel[objectName$="Title"] {
+    color: rgba(255,255,255,0.7);
+    font-size: 12pt;
+    font-weight: 600;
+    background: transparent;
+    border: none;
+}
+QFrame#cardSysInfo QLabel[objectName$="Value"] {
+    color: white;
+    font-size: 16pt;
+    font-weight: 700;
+    background: transparent;
+    border: none;
+}
+
+/* ════════════════════ PROGRESS BARS ════════════════════ */
+QProgressBar {
+    background-color: rgba(0,0,0,0.08);
+    border-radius: 6px;
+    border: none;
+    height: 12px;
+}
+QProgressBar#barCpuTemp::chunk {
+    background: qlineargradient(x1:0, y1:0, x2:1, y2:0,
+                                stop:0 #f9ca24, stop:1 #e74c3c);
+    border-radius: 6px;
+}
+QProgressBar#barCpuUsage::chunk {
+    background: qlineargradient(x1:0, y1:0, x2:1, y2:0,
+                                stop:0 #74b9ff, stop:1 #0984e3);
+    border-radius: 6px;
+}
+QProgressBar#barRam::chunk {
+    background: qlineargradient(x1:0, y1:0, x2:1, y2:0,
+                                stop:0 #55efc4, stop:1 #00b894);
+    border-radius: 6px;
+}
+QProgressBar#barStorage::chunk {
+    background: qlineargradient(x1:0, y1:0, x2:1, y2:0,
+                                stop:0 #81ecec, stop:1 #00cec9);
+    border-radius: 6px;
+}
+
+/* ════════════════════ FOOTER ════════════════════ */
+QFrame#Footer {
+    background-color: rgba(255,255,255,0.9);
+    border-radius: 12px;
+    border: 1px solid rgba(0,0,0,0.07);
+}
+QLabel#footerLeft,
+QLabel#footerRight {
+    color: #7f8c8d;
+    font-size: 13px;
+    font-weight: 500;
+    padding: 8px;
+    background: transparent;
+    border: none;
+}
+QLabel#lblDateTime {
+    background: qlineargradient(x1:0, y1:0, x2:1, y2:0,
+                                stop:0   #ff512f,
+                                stop:0.3 #f09819,
+                                stop:0.6 #ff8a00,
+                                stop:1   #ffb347);
+    color: rgb(10,17,18);
+    font-size: 18px;
+    font-weight: bold;
+    border-radius: 8px;
+    padding: 5px 12px;
+    border: none;
+}

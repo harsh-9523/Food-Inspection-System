@@ -1,0 +1,128 @@
+# ═════════════════════════════════════════════════════════════════════════════
+# Food_Insception_AI.pro - Updated .pro file with YOLO Integration
+# ═════════════════════════════════════════════════════════════════════════════
+
+QT += core gui concurrent
+
+greaterThan(QT_MAJOR_VERSION, 4): QT += widgets
+
+CONFIG += c++17
+
+# ─────────────────────────────────────────────────────────────────────────────
+# Compiler Settings
+# ─────────────────────────────────────────────────────────────────────────────
+DEFINES += QT_DEPRECATED_WARNINGS
+
+# ─────────────────────────────────────────────────────────────────────────────
+# OpenCV and YOLO Configuration
+# Choose ONE of the methods below:
+# ─────────────────────────────────────────────────────────────────────────────
+
+# METHOD 1: Using pkg-config (Recommended for Ubuntu/Linux)
+CONFIG += link_pkgconfig
+PKGCONFIG += opencv4
+
+# METHOD 2: Manual include and library paths (Alternative)
+# Uncomment if METHOD 1 does not work
+# INCLUDEPATH += /usr/local/include/opencv4 \
+#                /opt/opencv/opencv/include
+
+# LIBS += -L/usr/local/lib \
+#         -lopencv_core \
+#         -lopencv_imgproc \
+#         -lopencv_highgui \
+#         -lopencv_imgcodecs \
+#         -lopencv_dnn \
+#         -lopencv_videoio
+
+# ─────────────────────────────────────────────────────────────────────────────
+# Source Files - YOLO Integration
+# ─────────────────────────────────────────────────────────────────────────────
+SOURCES += \
+    main.cpp \
+    mainwindow.cpp \
+    applicationmanager.cpp \
+    applications.cpp \
+    appwindow.cpp \
+    cameraworker.cpp \
+    dashboard.cpp \
+    databasemanager.cpp \
+    databaseworker.cpp \
+    hardware.cpp \
+    home.cpp \
+    languagemanager.cpp \
+    log.cpp \
+    login.cpp \
+    report.cpp \
+    setting.cpp \
+    workerthread.cpp \
+    yolo_detector.cpp \
+    image_saver.cpp
+
+# ─────────────────────────────────────────────────────────────────────────────
+# Header Files - YOLO Integration
+# ─────────────────────────────────────────────────────────────────────────────
+HEADERS += \
+    mainwindow.h \
+    applicationmanager.h \
+    applications.h \
+    appwindow.h \
+    cameraworker.h \
+    dashboard.h \
+    databasemanager.h \
+    databaseworker.h \
+    hardware.h \
+    home.h \
+    languagemanager.h \
+    log.h \
+    login.h \
+    report.h \
+    setting.h \
+    translations.h \
+    workerthread.h \
+    yolo_detector.h \
+    image_saver.h \
+    config.h
+
+# ─────────────────────────────────────────────────────────────────────────────
+# UI Files
+# ─────────────────────────────────────────────────────────────────────────────
+FORMS += \
+    applicationmanager.ui \
+    applications.ui \
+    appwindow.ui \
+    dashboard.ui \
+    hardware.ui \
+    home.ui \
+    log.ui \
+    login.ui \
+    mainwindow.ui \
+    report.ui \
+    setting.ui
+
+# ─────────────────────────────────────────────────────────────────────────────
+# Resource Files
+# ─────────────────────────────────────────────────────────────────────────────
+RESOURCES += \
+    img.qrc
+
+# ─────────────────────────────────────────────────────────────────────────────
+# Deployment Rules
+# ─────────────────────────────────────────────────────────────────────────────
+qnx: target.path = /tmp/$${TARGET}/bin
+else: unix:!android: target.path = /opt/$${TARGET}/bin
+!isEmpty(target.path): INSTALLS += target
+
+# ─────────────────────────────────────────────────────────────────────────────
+# Build Settings
+# ─────────────────────────────────────────────────────────────────────────────
+CONFIG += use_gold_linker
+
+# ─────────────────────────────────────────────────────────────────────────────
+# Build instructions:
+# ─────────────────────────────────────────────────────────────────────────────
+# 1. Update config.h paths to your YOLO model files
+# 2. Run: qmake
+# 3. Run: make clean && make
+# 4. Run: ./Food_Insception_AI
+# ─────────────────────────────────────────────────────────────────────────────

@@ -1,0 +1,386 @@
+/* ========================================
+   HOME/CAMERA PAGE STYLESHEET
+   Food Inspection AI System
+   Qt 5.12 Compatible
+   ======================================== */
+
+/* ==================== MAIN HOME WIDGET ==================== */
+QWidget#Home {
+    background: qlineargradient(x1:0, y1:0, x2:1, y2:1,
+                                stop:0 #f5f7fa, 
+                                stop:0.5 #c3cfe2, 
+                                stop:1 #e0e7ef);
+}
+
+/* ==================== GLOBAL BUTTON STYLING ==================== */
+QPushButton {
+    border-radius: 45px;
+    background-color: rgba(255, 255, 255, 0.9);
+    border: 3px solid rgba(255, 255, 255, 0.5);
+}
+
+QPushButton:hover {
+    background-color: rgba(255, 255, 255, 1);
+    border: 3px solid rgba(255, 163, 72, 0.8);
+}
+
+QPushButton:pressed {
+    background-color: rgba(255, 163, 72, 0.3);
+    border: 3px solid rgba(255, 163, 72, 1);
+}
+
+/* ==================== GLOBAL LABEL STYLING ==================== */
+QLabel {
+    color: #2c3e50;
+    font-weight: 600;
+}
+
+/* ==================== GLOBAL FRAME STYLING ==================== */
+QFrame {
+    border-radius: 15px;
+}
+
+/* ==================== HEADER FRAME ==================== */
+QFrame#Header {
+    background: qlineargradient(x1:0, y1:0, x2:1, y2:0,
+                                stop:0 #ff6b35, 
+                                stop:0.5 #ffa348, 
+                                stop:1 #ffb85f);
+    border-radius: 16px;
+    border: none;
+}
+
+/* Header Buttons (Logout, Close, Report) */
+QFrame#Header QPushButton {
+    background: qlineargradient(x1:0, y1:0, x2:0, y2:1,
+                                stop:0 rgba(255, 255, 255, 0.35), 
+                                stop:1 rgba(255, 255, 255, 0.15));
+    border: 3px solid rgba(255, 255, 255, 0.5);
+    border-radius: 35px;
+}
+
+QFrame#Header QPushButton:hover {
+    background: qlineargradient(x1:0, y1:0, x2:0, y2:1,
+                                stop:0 rgba(255, 255, 255, 0.5), 
+                                stop:1 rgba(255, 255, 255, 0.3));
+    border: 3px solid rgba(255, 255, 255, 0.8);
+}
+
+QFrame#Header QPushButton:pressed {
+    background: rgba(255, 255, 255, 0.2);
+}
+
+/* Home Button Icon */
+QPushButton#backButton {
+    border-image: url(:/images/home.png) 0 0 0 0 stretch stretch;
+}
+
+/* Close Button Icon */
+QPushButton#btnClose {
+    border-image: url(:/images/close.png) 0 0 0 0 stretch stretch;
+}
+
+/* Report Button Icon */
+QPushButton#reportButton {
+    border-image: url(:/images/report.png) 0 0 0 0 stretch stretch;
+}
+
+/* Header Logo */
+QLabel#label_19 {
+    border-image: url(:/images/logo.png) 0 0 0 0 stretch stretch;
+    background-color: transparent;
+    border: none;
+}
+
+/* Header Labels */
+QFrame#Header QLabel {
+    background-color: transparent;
+    border: none;
+}
+
+/* ==================== COUNTER FRAME ==================== */
+QFrame#Counter {
+    background-color: rgba(255, 255, 255, 0.95);
+    border-radius: 16px;
+    border: 1px solid rgba(0, 0, 0, 0.08);
+}
+
+/* ==================== GOOD/BAD FRAME ==================== */
+QFrame#frame_2 {
+    background: qlineargradient(x1:0, y1:0, x2:1, y2:1,
+                                stop:0 rgba(46, 204, 113, 0.15), 
+                                stop:1 rgba(231, 76, 60, 0.15));
+    border-radius: 12px;
+    border: none;
+    padding: 15px;
+}
+
+QFrame#frame_2 QLabel {
+    font-size: 20px;
+    font-weight: 700;
+    background-color: transparent;
+    padding: 8px 15px;
+    border-radius: 8px;
+}
+
+/* Good Label */
+QLabel#good_2 {
+    color: rgb(38, 162, 105);
+    background-color: rgba(46, 204, 113, 0.15);
+    border-left: 5px solid rgb(38, 162, 105);
+}
+
+/* Bad Label */
+QLabel#bed_2 {
+    color: rgb(224, 27, 36);
+    background-color: rgba(231, 76, 60, 0.15);
+    border-left: 5px solid rgb(224, 27, 36);
+}
+
+/* ==================== COLOR COUNTERS FRAME ==================== */
+QFrame#frame_3 {
+    background-color: transparent;
+    border: none;
+}
+
+QFrame#frame_3 QLabel {
+    font-size: 15pt;
+    font-weight: 700;
+    padding: 10px 18px;
+    border-radius: 10px;
+    margin: 2px;
+    color: #2c3e50;
+}
+
+/* Individual Color Labels */
+QLabel#lblRed {
+    background: qlineargradient(x1:0, y1:0, x2:1, y2:0,
+                                stop:0 rgba(231, 76, 60, 0.25), 
+                                stop:1 rgba(231, 76, 60, 0.15));
+    border-left: 5px solid #e74c3c;
+}
+
+QLabel#lblBlue {
+    background: qlineargradient(x1:0, y1:0, x2:1, y2:0,
+                                stop:0 rgba(52, 152, 219, 0.25), 
+                                stop:1 rgba(52, 152, 219, 0.15));
+    border-left: 5px solid #3498db;
+}
+
+QLabel#lblBlack {
+    background: qlineargradient(x1:0, y1:0, x2:1, y2:0,
+                                stop:0 rgba(52, 73, 94, 0.25), 
+                                stop:1 rgba(52, 73, 94, 0.15));
+    border-left: 5px solid #34495e;
+}
+
+QLabel#lblYellow {
+    background: qlineargradient(x1:0, y1:0, x2:1, y2:0,
+                                stop:0 rgba(241, 196, 15, 0.25), 
+                                stop:1 rgba(241, 196, 15, 0.15));
+    border-left: 5px solid #f1c40f;
+}
+
+QLabel#lblWhite {
+    background: qlineargradient(x1:0, y1:0, x2:1, y2:0,
+                                stop:0 rgba(189, 195, 199, 0.35), 
+                                stop:1 rgba(189, 195, 199, 0.2));
+    border-left: 5px solid #bdc3c7;
+}
+
+QLabel#lblGreen {
+    background: qlineargradient(x1:0, y1:0, x2:1, y2:0,
+                                stop:0 rgba(46, 204, 113, 0.25), 
+                                stop:1 rgba(46, 204, 113, 0.15));
+    border-left: 5px solid #2ecc71;
+}
+
+QLabel#lblOrange {
+    background: qlineargradient(x1:0, y1:0, x2:1, y2:0,
+                                stop:0 rgba(230, 126, 34, 0.25), 
+                                stop:1 rgba(230, 126, 34, 0.15));
+    border-left: 5px solid #e67e22;
+}
+
+QLabel#lblOther {
+    background: qlineargradient(x1:0, y1:0, x2:1, y2:0,
+                                stop:0 rgba(155, 89, 182, 0.25), 
+                                stop:1 rgba(155, 89, 182, 0.15));
+    border-left: 5px solid #9b59b6;
+}
+
+/* ==================== CAMERA FRAME ==================== */
+QFrame#camera {
+    background: qlineargradient(x1:0, y1:0, x2:0, y2:1,
+                                stop:0 #e0e0e0, 
+                                stop:0.5 #e0e0e0, 
+                                stop:1 #e0e0e0);
+    border: 4px solid #667eea;
+    border-radius: 16px;
+}
+
+QLabel#cameraLabel {
+    background-color: transparent;
+    color: #e0e0e0;
+    font-size: 24px;
+    font-weight: 600;
+}
+
+/* ==================== CONTROL PANEL FRAME ==================== */
+QFrame#frame {
+    background-color: rgba(255, 255, 255, 0.95);
+    border-radius: 16px;
+    border: 1px solid rgba(0, 0, 0, 0.08);
+}
+
+
+
+
+/* Start Button */
+QPushButton#btnStart {
+    background: qlineargradient(x1:0, y1:0, x2:0, y2:1,
+                                stop:0 #56ab2f,
+                                stop:1 #1e7e0e);
+    border: none;
+    border-radius: 45px;
+    color: white;
+    font-size: 15px;
+    font-weight: bold;
+    font-family: "Segoe UI", Arial, sans-serif;
+    text-transform: uppercase;
+}
+
+QPushButton#btnStart:hover {
+    background: qlineargradient(x1:0, y1:0, x2:0, y2:1,
+                                stop:0 #76d44a,
+                                stop:1 #56ab2f);
+    color: #f0fff0;
+}
+
+QPushButton#btnStart:pressed {
+    background: qlineargradient(x1:0, y1:0, x2:0, y2:1,
+                                stop:0 #1e7e0e,
+                                stop:1 #145c09);
+    padding-top: 4px;
+    color: #ccffcc;
+}
+
+QPushButton#btnStart:disabled {
+    background: #555555;
+    color: #888888;
+}
+
+/* Stop Button */
+QPushButton#btnStop {
+    background: qlineargradient(x1:0, y1:0, x2:0, y2:1,
+                                stop:0 #eb3349,
+                                stop:1 #a50020);
+    border: none;
+    border-radius: 45px;
+    color: white;
+    font-size: 15px;
+    font-weight: bold;
+    font-family: "Segoe UI", Arial, sans-serif;
+    text-transform: uppercase;
+}
+
+QPushButton#btnStop:hover {
+    background: qlineargradient(x1:0, y1:0, x2:0, y2:1,
+                                stop:0 #ff5568,
+                                stop:1 #eb3349);
+    color: #fff0f0;
+}
+
+QPushButton#btnStop:pressed {
+    background: qlineargradient(x1:0, y1:0, x2:0, y2:1,
+                                stop:0 #a50020,
+                                stop:1 #7a0018);
+    padding-top: 4px;
+    color: #ffcccc;
+}
+
+QPushButton#btnStop:disabled {
+    background: #555555;
+    color: #888888;
+}
+
+
+
+
+
+
+
+
+
+/* Help Button */
+QPushButton#btnHelp {
+    background: qlineargradient(x1:0, y1:0, x2:1, y2:1,
+                                stop:0 #4facfe, 
+                                stop:1 #00f2fe);
+    border: none;
+    border-radius: 45px;
+    border-image: url(:/images/help.png) 0 0 0 0 stretch stretch;
+}
+
+QPushButton#btnHelp:hover {
+    background: qlineargradient(x1:0, y1:0, x2:1, y2:1,
+                                stop:0 #00f2fe, 
+                                stop:1 #4facfe);
+}
+
+/* ==================== INFO PANEL (frame_4) ==================== */
+QFrame#frame_4 {
+    background: qlineargradient(x1:0, y1:0, x2:1, y2:1,
+                                stop:0 #667eea, 
+                                stop:1 #764ba2);
+    border-radius: 14px;
+    border: none;
+    padding: 15px;
+}
+
+QFrame#frame_4 QLabel {
+    background-color: transparent;
+    color: white;
+    font-size: 20pt;
+    font-weight: 700;
+    border: none;
+    padding: 8px;
+}
+
+/* Current Color Label */
+QLabel#lblColor {
+    background-color: transparent;
+    color: white;
+}
+
+/* Total Count Label */
+QLabel#lbltotal {
+    background-color: transparent;
+    color: white;
+}
+
+/* ==================== FOOTER ==================== */
+QFrame#Footer {
+    background-color: rgba(255, 255, 255, 0.9);
+    border-radius: 14px;
+    border: 1px solid rgba(0, 0, 0, 0.08);
+}
+
+QLabel#footerLeft,
+QLabel#footerRight {
+    color: #7f8c8d;
+    font-size: 13px;
+    font-weight: 500;
+    padding: 10px;
+}
+
+QLabel#lblDateTime{
+   background: qlineargradient(x1:0, y1:0, x2:1, y2:0,
+                                stop:0 #ff512f, 
+                                stop:0.3 #f09819, 
+                                stop:0.6 #ff8a00, 
+                                stop:1 #ffb347); 
+    color: rgb(10, 17, 18);
+    font-size: 20px;
+    font:bold;
+}

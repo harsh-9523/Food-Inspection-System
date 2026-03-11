@@ -1,0 +1,534 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<ui version="4.0">
+ <class>Hardware</class>
+ <widget class="QWidget" name="Hardware">
+  <property name="geometry">
+   <rect><x>0</x><y>0</y><width>1556</width><height>871</height></rect>
+  </property>
+  <property name="windowTitle"><string>Hardware Monitor</string></property>
+
+  <layout class="QVBoxLayout" name="mainVLayout">
+   <property name="spacing"><number>8</number></property>
+   <property name="leftMargin"><number>10</number></property>
+   <property name="topMargin"><number>10</number></property>
+   <property name="rightMargin"><number>10</number></property>
+   <property name="bottomMargin"><number>10</number></property>
+
+   <!-- ══════════════════ HEADER ══════════════════ -->
+   <item>
+    <widget class="QFrame" name="frameHeader">
+     <property name="minimumSize"><size><width>0</width><height>100</height></size></property>
+     <property name="maximumSize"><size><width>16777215</width><height>110</height></size></property>
+     <property name="frameShape"><enum>QFrame::NoFrame</enum></property>
+     <layout class="QHBoxLayout" name="hLayoutHeader">
+      <property name="spacing"><number>8</number></property>
+      <property name="leftMargin"><number>10</number></property>
+      <property name="topMargin"><number>8</number></property>
+      <property name="rightMargin"><number>10</number></property>
+      <property name="bottomMargin"><number>8</number></property>
+
+      <item>
+       <widget class="QPushButton" name="btnClose">
+        <property name="minimumSize"><size><width>68</width><height>68</height></size></property>
+        <property name="maximumSize"><size><width>68</width><height>68</height></size></property>
+        <property name="cursor"><cursorShape>PointingHandCursor</cursorShape></property>
+        <property name="toolTip"><string>Close</string></property>
+        <property name="text"><string/></property>
+       </widget>
+      </item>
+
+      <item>
+       <widget class="QPushButton" name="btnBack">
+        <property name="minimumSize"><size><width>68</width><height>68</height></size></property>
+        <property name="maximumSize"><size><width>68</width><height>68</height></size></property>
+        <property name="cursor"><cursorShape>PointingHandCursor</cursorShape></property>
+        <property name="toolTip"><string>Back</string></property>
+        <property name="text"><string/></property>
+       </widget>
+      </item>
+
+      <item>
+       <spacer name="hSpacer1">
+        <property name="orientation"><enum>Qt::Horizontal</enum></property>
+        <property name="sizeHint" stdset="0"><size><width>40</width><height>20</height></size></property>
+       </spacer>
+      </item>
+
+      <item>
+       <widget class="QLabel" name="lblLogo">
+        <property name="minimumSize"><size><width>110</width><height>85</height></size></property>
+        <property name="maximumSize"><size><width>110</width><height>85</height></size></property>
+        <property name="text"><string/></property>
+       </widget>
+      </item>
+
+      <item>
+       <spacer name="hSpacer2">
+        <property name="orientation"><enum>Qt::Horizontal</enum></property>
+        <property name="sizeHint" stdset="0"><size><width>40</width><height>20</height></size></property>
+       </spacer>
+      </item>
+
+      <item>
+       <widget class="QPushButton" name="backButton">
+        <property name="minimumSize"><size><width>68</width><height>68</height></size></property>
+        <property name="maximumSize"><size><width>68</width><height>68</height></size></property>
+        <property name="cursor"><cursorShape>PointingHandCursor</cursorShape></property>
+        <property name="toolTip"><string>Home</string></property>
+        <property name="text"><string/></property>
+       </widget>
+      </item>
+
+     </layout>
+    </widget>
+   </item>
+
+   <!-- ══════════════════ PAGE TITLE ══════════════════ -->
+   <item>
+    <widget class="QLabel" name="lblPageTitle">
+     <property name="text"><string>⚙️  Hardware Monitor</string></property>
+     <property name="alignment"><set>Qt::AlignCenter</set></property>
+     <property name="maximumSize"><size><width>16777215</width><height>50</height></size></property>
+    </widget>
+   </item>
+
+   <!-- ══════════════════ CONTENT SCROLL AREA ══════════════════ -->
+   <item>
+    <widget class="QScrollArea" name="scrollArea">
+     <property name="sizePolicy">
+      <sizepolicy hsizetype="Expanding" vsizetype="Expanding">
+       <horstretch>0</horstretch><verstretch>0</verstretch>
+      </sizepolicy>
+     </property>
+     <property name="widgetResizable"><bool>true</bool></property>
+     <property name="frameShape"><enum>QFrame::NoFrame</enum></property>
+
+     <widget class="QWidget" name="scrollContents">
+
+      <layout class="QVBoxLayout" name="scrollVLayout">
+       <property name="spacing"><number>14</number></property>
+       <property name="leftMargin"><number>20</number></property>
+       <property name="topMargin"><number>14</number></property>
+       <property name="rightMargin"><number>20</number></property>
+       <property name="bottomMargin"><number>14</number></property>
+
+       <!-- ROW 1: CPU Temp | CPU Usage | CPU Freq -->
+       <item>
+        <layout class="QHBoxLayout" name="row1">
+         <property name="spacing"><number>14</number></property>
+
+         <!-- CPU TEMPERATURE CARD -->
+         <item>
+          <widget class="QFrame" name="cardCpuTemp">
+           <property name="sizePolicy">
+            <sizepolicy hsizetype="Expanding" vsizetype="Fixed">
+             <horstretch>0</horstretch><verstretch>0</verstretch>
+            </sizepolicy>
+           </property>
+           <property name="minimumSize"><size><width>0</width><height>160</height></size></property>
+           <layout class="QVBoxLayout" name="vCpuTemp">
+            <property name="spacing"><number>6</number></property>
+            <property name="leftMargin"><number>18</number></property>
+            <property name="topMargin"><number>14</number></property>
+            <property name="rightMargin"><number>18</number></property>
+            <property name="bottomMargin"><number>14</number></property>
+            <item>
+             <widget class="QLabel" name="lblCpuTempTitle">
+              <property name="text"><string>🌡️  CPU Temperature</string></property>
+             </widget>
+            </item>
+            <item>
+             <widget class="QLabel" name="lblCpuTempValue">
+              <property name="text"><string>-- °C</string></property>
+              <property name="alignment"><set>Qt::AlignCenter</set></property>
+             </widget>
+            </item>
+            <item>
+             <widget class="QProgressBar" name="barCpuTemp">
+              <property name="minimum"><number>0</number></property>
+              <property name="maximum"><number>100</number></property>
+              <property name="value"><number>0</number></property>
+              <property name="textVisible"><bool>false</bool></property>
+             </widget>
+            </item>
+           </layout>
+          </widget>
+         </item>
+
+         <!-- CPU USAGE CARD -->
+         <item>
+          <widget class="QFrame" name="cardCpuUsage">
+           <property name="minimumSize"><size><width>0</width><height>160</height></size></property>
+           <layout class="QVBoxLayout" name="vCpuUsage">
+            <property name="spacing"><number>6</number></property>
+            <property name="leftMargin"><number>18</number></property>
+            <property name="topMargin"><number>14</number></property>
+            <property name="rightMargin"><number>18</number></property>
+            <property name="bottomMargin"><number>14</number></property>
+            <item>
+             <widget class="QLabel" name="lblCpuUsageTitle">
+              <property name="text"><string>🖥️  CPU Usage</string></property>
+             </widget>
+            </item>
+            <item>
+             <widget class="QLabel" name="lblCpuUsageValue">
+              <property name="text"><string>-- %</string></property>
+              <property name="alignment"><set>Qt::AlignCenter</set></property>
+             </widget>
+            </item>
+            <item>
+             <widget class="QProgressBar" name="barCpuUsage">
+              <property name="minimum"><number>0</number></property>
+              <property name="maximum"><number>100</number></property>
+              <property name="value"><number>0</number></property>
+              <property name="textVisible"><bool>false</bool></property>
+             </widget>
+            </item>
+           </layout>
+          </widget>
+         </item>
+
+         <!-- CPU FREQUENCY CARD -->
+         <item>
+          <widget class="QFrame" name="cardCpuFreq">
+           <property name="minimumSize"><size><width>0</width><height>160</height></size></property>
+           <layout class="QVBoxLayout" name="vCpuFreq">
+            <property name="spacing"><number>6</number></property>
+            <property name="leftMargin"><number>18</number></property>
+            <property name="topMargin"><number>14</number></property>
+            <property name="rightMargin"><number>18</number></property>
+            <property name="bottomMargin"><number>14</number></property>
+            <item>
+             <widget class="QLabel" name="lblCpuFreqTitle">
+              <property name="text"><string>⚡  CPU Frequency</string></property>
+             </widget>
+            </item>
+            <item>
+             <widget class="QLabel" name="lblCpuFreqValue">
+              <property name="text"><string>-- MHz</string></property>
+              <property name="alignment"><set>Qt::AlignCenter</set></property>
+             </widget>
+            </item>
+           </layout>
+          </widget>
+         </item>
+
+         <!-- GPU TEMPERATURE CARD -->
+         <item>
+          <widget class="QFrame" name="cardGpuTemp">
+           <property name="minimumSize"><size><width>0</width><height>160</height></size></property>
+           <layout class="QVBoxLayout" name="vGpuTemp">
+            <property name="spacing"><number>6</number></property>
+            <property name="leftMargin"><number>18</number></property>
+            <property name="topMargin"><number>14</number></property>
+            <property name="rightMargin"><number>18</number></property>
+            <property name="bottomMargin"><number>14</number></property>
+            <item>
+             <widget class="QLabel" name="lblGpuTempTitle">
+              <property name="text"><string>🎮  GPU Temperature</string></property>
+             </widget>
+            </item>
+            <item>
+             <widget class="QLabel" name="lblGpuTempValue">
+              <property name="text"><string>-- °C</string></property>
+              <property name="alignment"><set>Qt::AlignCenter</set></property>
+             </widget>
+            </item>
+           </layout>
+          </widget>
+         </item>
+
+        </layout>
+       </item>
+
+       <!-- ROW 2: RAM | Storage -->
+       <item>
+        <layout class="QHBoxLayout" name="row2">
+         <property name="spacing"><number>14</number></property>
+
+         <!-- RAM CARD -->
+         <item>
+          <widget class="QFrame" name="cardRam">
+           <property name="sizePolicy">
+            <sizepolicy hsizetype="Expanding" vsizetype="Fixed">
+             <horstretch>0</horstretch><verstretch>0</verstretch>
+            </sizepolicy>
+           </property>
+           <property name="minimumSize"><size><width>0</width><height>160</height></size></property>
+           <layout class="QVBoxLayout" name="vRam">
+            <property name="spacing"><number>6</number></property>
+            <property name="leftMargin"><number>18</number></property>
+            <property name="topMargin"><number>14</number></property>
+            <property name="rightMargin"><number>18</number></property>
+            <property name="bottomMargin"><number>14</number></property>
+            <item>
+             <widget class="QLabel" name="lblRamTitle">
+              <property name="text"><string>🧠  RAM Usage</string></property>
+             </widget>
+            </item>
+            <item>
+             <widget class="QLabel" name="lblRamValue">
+              <property name="text"><string>-- MB / -- MB  (--%)</string></property>
+              <property name="alignment"><set>Qt::AlignCenter</set></property>
+             </widget>
+            </item>
+            <item>
+             <widget class="QProgressBar" name="barRam">
+              <property name="minimum"><number>0</number></property>
+              <property name="maximum"><number>100</number></property>
+              <property name="value"><number>0</number></property>
+              <property name="textVisible"><bool>false</bool></property>
+             </widget>
+            </item>
+           </layout>
+          </widget>
+         </item>
+
+         <!-- STORAGE CARD -->
+         <item>
+          <widget class="QFrame" name="cardStorage">
+           <property name="sizePolicy">
+            <sizepolicy hsizetype="Expanding" vsizetype="Fixed">
+             <horstretch>0</horstretch><verstretch>0</verstretch>
+            </sizepolicy>
+           </property>
+           <property name="minimumSize"><size><width>0</width><height>160</height></size></property>
+           <layout class="QVBoxLayout" name="vStorage">
+            <property name="spacing"><number>6</number></property>
+            <property name="leftMargin"><number>18</number></property>
+            <property name="topMargin"><number>14</number></property>
+            <property name="rightMargin"><number>18</number></property>
+            <property name="bottomMargin"><number>14</number></property>
+            <item>
+             <widget class="QLabel" name="lblStorageTitle">
+              <property name="text"><string>💾  Storage (Root /)</string></property>
+             </widget>
+            </item>
+            <item>
+             <widget class="QLabel" name="lblStorageValue">
+              <property name="text"><string>-- GB / -- GB  (--%)</string></property>
+              <property name="alignment"><set>Qt::AlignCenter</set></property>
+             </widget>
+            </item>
+            <item>
+             <widget class="QProgressBar" name="barStorage">
+              <property name="minimum"><number>0</number></property>
+              <property name="maximum"><number>100</number></property>
+              <property name="value"><number>0</number></property>
+              <property name="textVisible"><bool>false</bool></property>
+             </widget>
+            </item>
+           </layout>
+          </widget>
+         </item>
+
+        </layout>
+       </item>
+
+       <!-- ROW 3: Uptime | Internet | Network Interfaces -->
+       <item>
+        <layout class="QHBoxLayout" name="row3">
+         <property name="spacing"><number>14</number></property>
+
+         <!-- UPTIME CARD -->
+         <item>
+          <widget class="QFrame" name="cardUptime">
+           <property name="sizePolicy">
+            <sizepolicy hsizetype="Expanding" vsizetype="Fixed">
+             <horstretch>0</horstretch><verstretch>0</verstretch>
+            </sizepolicy>
+           </property>
+           <property name="minimumSize"><size><width>0</width><height>130</height></size></property>
+           <layout class="QVBoxLayout" name="vUptime">
+            <property name="spacing"><number>6</number></property>
+            <property name="leftMargin"><number>18</number></property>
+            <property name="topMargin"><number>14</number></property>
+            <property name="rightMargin"><number>18</number></property>
+            <property name="bottomMargin"><number>14</number></property>
+            <item>
+             <widget class="QLabel" name="lblUptimeTitle">
+              <property name="text"><string>⏱️  System Uptime</string></property>
+             </widget>
+            </item>
+            <item>
+             <widget class="QLabel" name="lblUptimeValue">
+              <property name="text"><string>--</string></property>
+              <property name="alignment"><set>Qt::AlignCenter</set></property>
+             </widget>
+            </item>
+           </layout>
+          </widget>
+         </item>
+
+         <!-- INTERNET CARD -->
+         <item>
+          <widget class="QFrame" name="cardInternet">
+           <property name="minimumSize"><size><width>0</width><height>130</height></size></property>
+           <layout class="QVBoxLayout" name="vInternet">
+            <property name="spacing"><number>6</number></property>
+            <property name="leftMargin"><number>18</number></property>
+            <property name="topMargin"><number>14</number></property>
+            <property name="rightMargin"><number>18</number></property>
+            <property name="bottomMargin"><number>14</number></property>
+            <item>
+             <widget class="QLabel" name="lblInternetTitle">
+              <property name="text"><string>🌐  Internet Connectivity</string></property>
+             </widget>
+            </item>
+            <item>
+             <widget class="QLabel" name="lblInternetValue">
+              <property name="text"><string>Checking...</string></property>
+              <property name="alignment"><set>Qt::AlignCenter</set></property>
+             </widget>
+            </item>
+           </layout>
+          </widget>
+         </item>
+
+         <!-- NETWORK INTERFACES CARD -->
+         <item>
+          <widget class="QFrame" name="cardNetwork">
+           <property name="sizePolicy">
+            <sizepolicy hsizetype="Expanding" vsizetype="Fixed">
+             <horstretch>0</horstretch><verstretch>0</verstretch>
+            </sizepolicy>
+           </property>
+           <property name="minimumSize"><size><width>0</width><height>130</height></size></property>
+           <layout class="QVBoxLayout" name="vNetwork">
+            <property name="spacing"><number>6</number></property>
+            <property name="leftMargin"><number>18</number></property>
+            <property name="topMargin"><number>14</number></property>
+            <property name="rightMargin"><number>18</number></property>
+            <property name="bottomMargin"><number>14</number></property>
+            <item>
+             <widget class="QLabel" name="lblNetworkTitle">
+              <property name="text"><string>📡  Network Interfaces</string></property>
+             </widget>
+            </item>
+            <item>
+             <widget class="QLabel" name="lblNetworkValue">
+              <property name="text"><string>--</string></property>
+              <property name="alignment"><set>Qt::AlignLeft</set></property>
+             </widget>
+            </item>
+           </layout>
+          </widget>
+         </item>
+
+        </layout>
+       </item>
+
+       <!-- ROW 4: System Info (hostname, kernel, arch) -->
+       <item>
+        <widget class="QFrame" name="cardSysInfo">
+         <property name="minimumSize"><size><width>0</width><height>130</height></size></property>
+         <layout class="QHBoxLayout" name="hSysInfo">
+          <property name="spacing"><number>40</number></property>
+          <property name="leftMargin"><number>30</number></property>
+          <property name="topMargin"><number>18</number></property>
+          <property name="rightMargin"><number>30</number></property>
+          <property name="bottomMargin"><number>18</number></property>
+
+          <item>
+           <layout class="QVBoxLayout">
+            <item><widget class="QLabel" name="lblHostnameTitle"><property name="text"><string>🖥️  Hostname</string></property></widget></item>
+            <item><widget class="QLabel" name="lblHostnameValue"><property name="text"><string>--</string></property></widget></item>
+           </layout>
+          </item>
+
+          <item><spacer name="hSysInfoSp1"><property name="orientation"><enum>Qt::Horizontal</enum></property><property name="sizeHint" stdset="0"><size><width>20</width><height>20</height></size></property></spacer></item>
+
+          <item>
+           <layout class="QVBoxLayout">
+            <item><widget class="QLabel" name="lblKernelTitle"><property name="text"><string>🐧  Kernel</string></property></widget></item>
+            <item><widget class="QLabel" name="lblKernelValue"><property name="text"><string>--</string></property></widget></item>
+           </layout>
+          </item>
+
+          <item><spacer name="hSysInfoSp2"><property name="orientation"><enum>Qt::Horizontal</enum></property><property name="sizeHint" stdset="0"><size><width>20</width><height>20</height></size></property></spacer></item>
+
+          <item>
+           <layout class="QVBoxLayout">
+            <item><widget class="QLabel" name="lblArchTitle"><property name="text"><string>⚙️  Architecture</string></property></widget></item>
+            <item><widget class="QLabel" name="lblArchValue"><property name="text"><string>--</string></property></widget></item>
+           </layout>
+          </item>
+
+          <item><spacer name="hSysInfoSp3"><property name="orientation"><enum>Qt::Horizontal</enum></property><property name="sizeHint" stdset="0"><size><width>20</width><height>20</height></size></property></spacer></item>
+
+          <item>
+           <layout class="QVBoxLayout">
+            <item><widget class="QLabel" name="lblQtVersionTitle"><property name="text"><string>🔷  Qt Version</string></property></widget></item>
+            <item><widget class="QLabel" name="lblQtVersionValue"><property name="text"><string>--</string></property></widget></item>
+           </layout>
+          </item>
+
+         </layout>
+        </widget>
+       </item>
+
+       <!-- Bottom spacer -->
+       <item>
+        <spacer name="vBottomSpacer">
+         <property name="orientation"><enum>Qt::Vertical</enum></property>
+         <property name="sizeHint" stdset="0"><size><width>20</width><height>20</height></size></property>
+        </spacer>
+       </item>
+
+      </layout>
+     </widget>
+    </widget>
+   </item>
+
+   <!-- ══════════════════ FOOTER ══════════════════ -->
+   <item>
+    <widget class="QFrame" name="Footer">
+     <property name="minimumSize"><size><width>0</width><height>55</height></size></property>
+     <property name="maximumSize"><size><width>16777215</width><height>65</height></size></property>
+     <property name="frameShape"><enum>QFrame::NoFrame</enum></property>
+     <layout class="QHBoxLayout" name="hLayoutFooter">
+      <property name="leftMargin"><number>10</number></property>
+      <property name="rightMargin"><number>10</number></property>
+
+      <item>
+       <widget class="QLabel" name="footerLeft">
+        <property name="text"><string>© 2026 Food Inspection AI System</string></property>
+       </widget>
+      </item>
+
+      <item>
+       <spacer name="hFooterSp1">
+        <property name="orientation"><enum>Qt::Horizontal</enum></property>
+        <property name="sizeHint" stdset="0"><size><width>40</width><height>20</height></size></property>
+       </spacer>
+      </item>
+
+      <item>
+       <widget class="QLabel" name="lblDateTime">
+        <property name="text"><string/></property>
+        <property name="alignment"><set>Qt::AlignCenter</set></property>
+       </widget>
+      </item>
+
+      <item>
+       <spacer name="hFooterSp2">
+        <property name="orientation"><enum>Qt::Horizontal</enum></property>
+        <property name="sizeHint" stdset="0"><size><width>40</width><height>20</height></size></property>
+       </spacer>
+      </item>
+
+      <item>
+       <widget class="QLabel" name="footerRight">
+        <property name="text"><string>🤖 Powered by IRS – Ishitva Robotic Systems</string></property>
+       </widget>
+      </item>
+
+     </layout>
+    </widget>
+   </item>
+
+  </layout>
+ </widget>
+ <resources/>
+ <connections/>
+</ui>

@@ -1,0 +1,250 @@
+/* ========================================
+   DASHBOARD STYLESHEET
+   Food Inspection AI System
+   Qt 5.12 Compatible
+   ======================================== */
+
+/* ==================== MAIN DASHBOARD WIDGET ==================== */
+QWidget#Dashboard {
+    background: qlineargradient(x1:0, y1:0, x2:1, y2:1,
+                                stop:0 #f5f7fa);
+}
+
+/* ==================== HEADER FRAME ==================== */
+QFrame#Header {
+    background: qlineargradient(x1:0, y1:0, x2:1, y2:0,
+                                stop:0 #ff512f, 
+                                stop:0.3 #f09819, 
+                                stop:0.6 #ff8a00, 
+                                stop:1 #ffb347);
+    border-radius: 18px;
+    border: none;
+}
+
+/* Header Buttons (Logout, Close) */
+QFrame#Header QPushButton {
+    background: qlineargradient(x1:0, y1:0, x2:0, y2:1,
+                                stop:0 rgba(255, 255, 255, 0.35), 
+                                stop:1 rgba(255, 255, 255, 0.15));
+    border: 3px solid rgba(255, 255, 255, 0.5);
+    border-radius: 35px;
+}
+
+QFrame#Header QPushButton:hover {
+    background: qlineargradient(x1:0, y1:0, x2:0, y2:1,
+                                stop:0 rgba(255, 255, 255, 0.5), 
+                                stop:1 rgba(255, 255, 255, 0.3));
+    border: 3px solid rgba(255, 255, 255, 0.8);
+}
+
+QFrame#Header QPushButton:pressed {
+    background: rgba(255, 255, 255, 0.2);
+}
+
+/* Logout Button Icon */
+QPushButton#btnLogout {
+    border-image: url(:/images/logout.png) 0 0 0 0 stretch stretch;
+}
+
+/* Close Button Icon */
+QPushButton#btnClose {
+    border-image: url(:/images/close.png) 0 0 0 0 stretch stretch;
+}
+
+/* Header Logo */
+QLabel#logo {
+    border-image: url(:/images/logo.png) 0 0 0 0 stretch stretch;
+    background-color: transparent;
+    border: none;
+}
+
+/* Header Title Label */
+QLabel#titleLabel {
+    font-size: 32px;
+    font-weight: 800;
+    color: white;
+    padding: 0px 20px;
+    background-color: transparent;
+    border: none;
+}
+
+/* ==================== CONTENT AREA ==================== */
+QFrame#contentArea {
+    background-color: transparent;
+    border: none;
+}
+
+/* Welcome Label */
+QLabel#welcomeLabel {
+    font-size: 28px;
+    font-weight: 700;
+    color: #2c3e50;
+    padding: 10px;
+}
+
+/* ==================== MODULES CONTAINER ==================== */
+QFrame#modulesContainer {
+    background-color: transparent;
+    border: none;
+}
+
+/* ==================== MODULE CARDS - CAMERA (HOME) ==================== */
+QFrame#frameHome {
+    background-color: rgba(255, 255, 255, 0.95);
+    border: 2px solid rgba(52, 152, 219, 0.3);
+    border-radius: 18px;
+}
+
+QFrame#frameHome:hover {
+    background: qlineargradient(x1:0, y1:0, x2:0, y2:1,
+                                stop:0 rgba(255, 255, 255, 1), 
+                                stop:1 rgba(52, 152, 219, 0.15));
+    border: 3px solid #3498db;
+}
+
+QPushButton#btnHome {
+    background-color: transparent;
+    border: none;
+}
+
+QLabel#lblHome {
+    font-size: 20px;
+    font-weight: 700;
+    color: #3498db;
+    background-color: transparent;
+}
+
+/* ==================== MODULE CARDS - SETTINGS ==================== */
+QFrame#frameSettings {
+    background-color: rgba(255, 255, 255, 0.95);
+    border: 2px solid rgba(155, 89, 182, 0.3);
+    border-radius: 18px;
+}
+
+QFrame#frameSettings:hover {
+    background: qlineargradient(x1:0, y1:0, x2:0, y2:1,
+                                stop:0 rgba(255, 255, 255, 1), 
+                                stop:1 rgba(155, 89, 182, 0.15));
+    border: 3px solid #9b59b6;
+}
+
+QPushButton#btnSettings {
+    background-color: transparent;
+    border: none;
+    font-size: 60pt;
+}
+
+QLabel#lblSettings {
+    font-size: 20px;
+    font-weight: 700;
+    color: #9b59b6;
+    background-color: transparent;
+}
+
+/* ==================== MODULE CARDS - REPORTS ==================== */
+QFrame#frameReports {
+    background-color: rgba(255, 255, 255, 0.95);
+    border: 2px solid rgba(46, 204, 113, 0.3);
+    border-radius: 18px;
+}
+
+QFrame#frameReports:hover {
+    background: qlineargradient(x1:0, y1:0, x2:0, y2:1,
+                                stop:0 rgba(255, 255, 255, 1), 
+                                stop:1 rgba(46, 204, 113, 0.15));
+    border: 3px solid #2ecc71;
+}
+
+QPushButton#btnReports {
+    background-color: transparent;
+    border: none;
+}
+
+QLabel#lblReports {
+    font-size: 20px;
+    font-weight: 700;
+    color: #2ecc71;
+    background-color: transparent;
+}
+
+/* ==================== MODULE CARDS - LOGS ==================== */
+QFrame#frameLogs {
+    background-color: rgba(255, 255, 255, 0.95);
+    border: 2px solid rgba(241, 196, 15, 0.3);
+    border-radius: 18px;
+}
+
+QFrame#frameLogs:hover {
+    background: qlineargradient(x1:0, y1:0, x2:0, y2:1,
+                                stop:0 rgba(255, 255, 255, 1), 
+                                stop:1 rgba(241, 196, 15, 0.15));
+    border: 3px solid #f1c40f;
+}
+
+QPushButton#btnLogs {
+    background-color: transparent;
+    border: none;
+}
+
+QLabel#lblLogs {
+    font-size: 20px;
+    font-weight: 700;
+    color: #f1c40f;
+    background-color: transparent;
+}
+
+/* ==================== MODULE CARDS - HARDWARE ==================== */
+QFrame#frameHardware {
+    background-color: rgba(255, 255, 255, 0.95);
+    border: 2px solid rgba(231, 76, 60, 0.3);
+    border-radius: 18px;
+}
+
+QFrame#frameHardware:hover {
+    background: qlineargradient(x1:0, y1:0, x2:0, y2:1,
+                                stop:0 rgba(255, 255, 255, 1), 
+                                stop:1 rgba(231, 76, 60, 0.15));
+    border: 3px solid #e74c3c;
+}
+
+QPushButton#btnHardware {
+    background-color: transparent;
+    border: none;
+}
+
+QLabel#lblHardware {
+    font-size: 20px;
+    font-weight: 700;
+    color: #e74c3c;
+    background-color: transparent;
+}
+
+/* ==================== FOOTER ==================== */
+QFrame#Footer {
+    background-color: rgba(255, 255, 255, 0.9);
+    border-radius: 14px;
+    border: 1px solid rgba(0, 0, 0, 0.08);
+}
+
+QLabel#footerLeft,
+QLabel#footerRight {
+    color: #7f8c8d;
+    font-size: 13px;
+    font-weight: 500;
+    padding: 10px;
+}
+
+QLabel#lblDateTime{
+   background: qlineargradient(x1:0, y1:0, x2:1, y2:0,
+                                stop:0 #ff512f, 
+                                stop:0.3 #f09819, 
+                                stop:0.6 #ff8a00, 
+                                stop:1 #ffb347);
+    color: rgb(10, 17, 18);
+    font-size: 20px;
+    font:bold;
+}
+/* ==================== GLOBAL LABEL STYLING ==================== */
+QLabel {
+    color: #3c73aa;
+}

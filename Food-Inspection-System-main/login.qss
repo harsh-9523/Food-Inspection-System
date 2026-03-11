@@ -1,0 +1,175 @@
+/* ========================================
+   LOGIN PAGE STYLESHEET
+   Food Inspection AI System
+   Qt 5.12 Compatible
+   ======================================== */
+
+/* ==================== MAIN LOGIN WIDGET ==================== */
+QWidget#Login {
+    background: qlineargradient(x1:0, y1:0, x2:1, y2:1,
+                                stop:0 #f5f7fa, 
+                                stop:0.5 #c3cfe2, 
+                                stop:1 #e0e7ef);
+}
+
+/* ==================== BRANDING SECTION (LEFT SIDE) ==================== */
+QFrame#brandingSection {
+    background: qlineargradient(x1:0, y1:0, x2:0, y2:1,
+                                stop:0 #ff6b35, 
+                                stop:0.3 #f7931e, 
+                                stop:0.7 #fdc830, 
+                                stop:1 #f37335);
+    border: none;
+}
+
+/* Brand Logo */
+QLabel#brandLogo {
+    border-image: url(:/images/logo.png) 0 0 0 0 stretch stretch;
+    background-color: transparent;
+    border: none;
+}
+
+/* Brand Title */
+QLabel#brandTitle {
+    font-size: 42px;
+    font-weight: 800;
+    color: white;
+    text-align: center;
+    padding: 0px;
+    /* letter-spacing: 1px; */
+    background-color: transparent;
+}
+
+/* Brand Subtitle */
+QLabel#brandSubtitle {
+    font-size: 20px;
+    font-weight: 500;
+    color: rgba(255, 255, 255, 0.95);
+    padding: 0px 20px;
+    background-color: transparent;
+}
+
+/* ==================== FEATURES FRAME ==================== */
+QFrame#featuresFrame {
+    background-color: rgba(255, 255, 255, 0.15);
+    border-radius: 15px;
+    padding: 20px;
+}
+
+/* Feature Labels */
+QLabel#feature1,
+QLabel#feature2,
+QLabel#feature3,
+QLabel#feature4 {
+    font-size: 16px;
+    font-weight: 600;
+    color: white;
+    padding: 8px 0px;
+    background-color: transparent;
+}
+
+/* ==================== LOGIN SECTION (RIGHT SIDE) ==================== */
+QFrame#loginSection {
+    background-color: white;
+    border: none;
+}
+
+/* ==================== LOGIN CARD ==================== */
+QFrame#loginCard {
+    background-color: white;
+    border: none;
+}
+
+/* Login Title */
+QLabel#titleLabel {
+    font-size: 36px;
+    font-weight: 800;
+    color: #2c3e50;
+    padding: 0px;
+}
+
+/* Login Subtitle */
+QLabel#subtitleLabel {
+    font-size: 15px;
+    font-weight: 500;
+    color: #7f8c8d;
+    padding: 0px;
+}
+
+/* ==================== LOGIN CREDENTIALS FRAME ==================== */
+QFrame#Login_cred {
+    background-color: transparent;
+    border: none;
+}
+
+/* Input Field Labels */
+QLabel#label,
+QLabel#label_2 {
+    font-size: 14px;
+    font-weight: 600;
+    color: #2c3e50;
+    padding: 0px;
+}
+
+/* ==================== INPUT FIELDS ==================== */
+QLineEdit {
+    border: 2px solid #e0e0e0;
+    border-radius: 10px;
+    padding: 12px 15px;
+    font-size: 15px;
+    background-color: rgba(255, 255, 255, 0.9);
+    color: #2c3e50;
+}
+
+QLineEdit:focus {
+    border: 2px solid #667eea;
+    background-color: white;
+}
+
+QLineEdit:hover {
+    border: 2px solid #d0d0d0;
+}
+
+/* ==================== LOGIN BUTTON ==================== */
+QPushButton#loginButton {
+    background: qlineargradient(x1:0, y1:0, x2:1, y2:0,
+                                stop:0 #667eea, 
+                                stop:1 #764ba2);
+    color: white;
+    border: none;
+    border-radius: 12px;
+    padding: 14px;
+    font-size: 16px;
+    font-weight: 700;
+}
+
+QPushButton#loginButton:hover {
+    background: qlineargradient(x1:0, y1:0, x2:1, y2:0,
+                                stop:0 #764ba2, 
+                                stop:1 #667eea);
+}
+
+QPushButton#loginButton:pressed {
+    background: qlineargradient(x1:0, y1:0, x2:1, y2:0,
+                                stop:0 #5a3d8a, 
+                                stop:1 #5566c2);
+}
+
+/* ==================== FOOTER INFO LABEL ==================== */
+QLabel#infoLabel {
+    color: #95a5a6;
+    font-size: 12px;
+    font-weight: 500;
+    padding: 20px;
+}
+
+/* ==================== GLOBAL LABEL STYLING ==================== */
+QLabel {
+    color: #2c3e50;
+}
+
+/* Branding Section Labels */
+QFrame#brandingSection QLabel {
+    color: white;
+    background-color: transparent;
+}

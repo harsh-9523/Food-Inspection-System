@@ -1,0 +1,78 @@
+# 🚀 QUICK START - Build Now!
+
+## ✅ What Was Fixed
+
+Your **make_unique error** has been fixed:
+
+```diff
+- CONFIG += c++11           ❌ (doesn't have make_unique)
++ CONFIG += c++17           ✅ (has make_unique)
+
+Added to SOURCES:
++ yolo_detector.cpp
++ image_saver.cpp
+
+Added to HEADERS:
++ yolo_detector.h
++ image_saver.h
++ config.h
+```
+
+---
+
+## 🔨 Build in 3 Commands
+
+### Command 1: Install (First time only)
+```bash
+sudo apt-get install -y qtbase5-dev qttools5-dev-tools libopencv-dev
+```
+
+### Command 2: Navigate
+```bash
+cd "/home/manish-vala/Downloads/Full_Project (1)/Full_Project/New_Pro/backup_code/Food-Inspection-System-main"
+```
+
+### Command 3: Build
+```bash
+qmake Food_Insception_AI.pro && make clean && make -j4
+```
+
+Done! ✅
+
+---
+
+## 📋 Copy-Paste Ready
+
+```bash
+# All in one
+sudo apt-get install -y qtbase5-dev qttools5-dev-tools libopencv-dev && \
+cd "/home/manish-vala/Downloads/Full_Project (1)/Full_Project/New_Pro/backup_code/Food-Inspection-System-main" && \
+qmake Food_Insception_AI.pro && make clean && make -j4 && \
+echo "✅ BUILD COMPLETE!" && ls -lh Food_Insception_AI
+```
+
+---
+
+## 🎯 Status
+
+| Task | Status |
+|------|--------|
+| C++ Standard | ✅ C++17 |
+| YOLO Files | ✅ Added |
+| .pro Updated | ✅ Yes |
+| Ready to build | ✅ Yes |
+
+---
+
+## ❓ Issues?
+
+| Issue | Fix |
+|-------|-----|
+| "qmake not found" | `sudo apt-get install qtbase5-dev` |
+| "opencv not found" | `sudo apt-get install libopencv-dev` |
+| "Makefile not found" | `rm -f Makefile && qmake` |
+| Build still fails | See BUILD_SETUP_GUIDE.md |
+
+---
+
+**Build command ready! Go! 🚀**
